@@ -1,4 +1,4 @@
-# MCP (Model Context Protocol) – Hands-on Examples
+# MCP (Model Context Protocol) 
 
 This folder contains practical examples for learning how to build MCP servers and connect them to AI agents using LangChain.
 
